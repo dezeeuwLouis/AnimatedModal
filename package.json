@@ -1,0 +1,28 @@
+{
+  "name": "react-native-animated-modal",
+  "version": "0.1.0",
+  "description": "Animated bottom-sheet modal for React Native with swipe-to-close gesture support",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.72",
+    "react-native-gesture-handler": ">=2",
+    "react-native-reanimated": ">=3"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "react-native": "^0.76.0",
+    "react-native-gesture-handler": "^2.20.0",
+    "react-native-reanimated": "^3.16.0",
+    "typescript": "^5.5.0"
+  },
+  "license": "MIT"
+}
